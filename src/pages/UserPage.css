@@ -1,0 +1,99 @@
+/* Container for the users page */
+.users-container {
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Page heading */
+.users-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+/* Table styling */
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+/* Table header */
+.users-table th {
+  background-color: #4CAF50;
+  color: rgb(14, 14, 14);
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* Table body */
+.users-table td {
+  border-bottom: 1px solid #000000;
+  padding: 12px;
+  font-size: 14px;
+  color:#000000
+}
+
+
+
+/* Row hover effect */
+.users-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Action buttons */
+.users-table button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+}
+
+/* Edit button */
+.users-table .edit-btn {
+  background-color: #2196F3;
+  color: white;
+}
+
+.users-table .edit-btn:hover {
+  background-color: #0b7dda;
+}
+
+/* Delete button */
+.users-table .delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.users-table .delete-btn:hover {
+  background-color: #da190b;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .users-container {
+    padding: 20px;
+  }
+
+  .users-table th, .users-table td {
+    padding: 8px;
+    font-size: 12px;
+    color:#000000
+  }
+
+  .users-table button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+
+}

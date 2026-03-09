@@ -1,0 +1,82 @@
+.payments-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.payments-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.filter-section label {
+  font-weight: 600;
+  color: #555;
+}
+
+.filter-section select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.payments-table th,
+.payments-table td {
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.payments-table th {
+  background: #f4f6f9;
+  color: #333;
+  font-weight: 600;
+}
+
+.payments-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.payments-table tbody tr:hover {
+  background: #f0f4ff;
+  transition: background 0.3s ease;
+}
+
+.payments-table td {
+  color: #444;
+}
+
+/* Status colors */
+.payments-table td:nth-child(4) {
+  font-weight: 600;
+}
+
+.payments-table td:nth-child(4):contains("Approved") {
+  color: #2e7d32; /* green */
+}
+
+.payments-table td:nth-child(4):contains("Not Approved") {
+  color: #c62828; /* red */
+}
